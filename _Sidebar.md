@@ -1,1 +1,1 @@
-Table of Content
+Quick Reference Guide
