@@ -1,6 +1,6 @@
 # Table of contents
 1. [Important points](important-points)
-   1. [Spaced repetition of practice](spaced-repetition-of-practice)
+   1. [Spaced repetition of practice](#spaced-repetition-of-practice)
 1. [Important links](important-links)
 ## Important points
 ### Spaced repetition of practice
