@@ -11,7 +11,7 @@
  
 | Command                              | Description                                                                       |
 | ------------------------------------ | --------------------------------------------------------------------------------- |
-| nvm -ls-remote                       | Displays every possible node version that can be installed                        |
+| nvm ls-remote                       | Displays every possible node version that can be installed                        |
 | nvm install \<Version\>              | Installs the specific version of node                                             |
 | nvm install node                     | Installs the latest version of node                                               |
 | nvm ls                               | List all the installed versions in the local machine                               |
