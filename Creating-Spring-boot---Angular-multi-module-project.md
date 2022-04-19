@@ -43,7 +43,7 @@
 ### Step 1: Create a minimal angular project
    * Open terminal and Navigate to _**src/main/java**_ folder in the frontend module and create a directory web
    * Under web directory Run **ng new -skip-git magic-app
-      In this command, we are skipping the git repository creation and creating a directory _**web**_ and angular application with the name _**node-app**_ 
+      In this command, we are skipping the git repository creation and creating a directory _**web**_ and angular application with the name _**magic-app**_ 
       * Select Add routing as y and stylesheet format as CSS
    * Now add the below build configuration in _**frontend/pom.xml**_
    ``` xml
@@ -52,7 +52,7 @@
 			<plugin>
 				<groupId>com.github.eirslett</groupId>
 				<artifactId>frontend-maven-plugin</artifactId>
-				<version>0.0.28</version>
+				<version>1.12.1</version>
 				<configuration>
 					<workingDirectory>./</workingDirectory>
 					<nodeVersion>${node.version}</nodeVersion>
@@ -94,5 +94,8 @@
 		</plugins>
 	</build>
    ```
- 
-
+   * Now add the below to root pom _**magic/pom.xml**_ unter _**<properties></properties>**_ to specify node and npm versions
+   ``` xml
+		<node.version>16.14.2</node.version>
+		<npm.version>8.5.0</npm.version>
+   ```
