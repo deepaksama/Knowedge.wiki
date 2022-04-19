@@ -17,4 +17,23 @@
 
 ### Step 3: Follow Step 2 and create new module **frontend**
 ### Step 4: Move application to backend module
-   * 
+   * Right click on application files package and select _Refactor -> Move_ and select _src/main/java_ from backend module
+### Step 5: Move build plugin config from root pom _**magic/pom.xml**_ to _**magic/backend/pom.xml**_
+   ```xml
+	<build>
+		<plugins>
+			<plugin>
+				<groupId>org.springframework.boot</groupId>
+				<artifactId>spring-boot-maven-plugin</artifactId>
+			</plugin>
+		</plugins>
+	</build> 
+   ```
+### Step 6: Modify backend and frontend module pom files to include jar packaging
+   * Modify the pom.xml to add below
+   ``` xml 
+      <packaging> jar </packaging>
+   ```
+### Step 7: Now build the project to verify everything compiles fine
+
+
