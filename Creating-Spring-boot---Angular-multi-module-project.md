@@ -1,5 +1,7 @@
 # Creating Spring boot + Angular multi-module project
 
+## Create Multi-Module Project
+
 ### Step 1: Create a spring boot project with minimum dependencies using spring initializer [https://start.spring.io/](https://start.spring.io/)
    * Initializer config
 
@@ -36,4 +38,10 @@
    ```
 ### Step 7: Now build the project to verify everything compiles fine
 
+## Create Angular Project
+
+### Step 1: Create a minimal angular project
+   * Open terminal and Navigate to _**src/main/java**_ folder in the frontend module
+   * Run **ng new -skip-git -directory web np-app
+      In this command we are skipping the git repository creation and create a directory web and angular application with name _**node-app**_ 
 
