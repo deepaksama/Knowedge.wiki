@@ -41,7 +41,58 @@
 ## Create Angular Project
 
 ### Step 1: Create a minimal angular project
-   * Open terminal and Navigate to _**src/main/java**_ folder in the frontend module
-   * Run **ng new -skip-git -directory web np-app
-      In this command we are skipping the git repository creation and create a directory web and angular application with name _**node-app**_ 
+   * Open terminal and Navigate to _**src/main/java**_ folder in the frontend module and create a directory web
+   * Under web directory Run **ng new -skip-git magic-app
+      In this command, we are skipping the git repository creation and creating a directory _**web**_ and angular application with the name _**node-app**_ 
+      * Select Add routing as y and stylesheet format as CSS
+   * Now add the below build configuration in _**frontend/pom.xml**_
+   ``` xml
+	<build>
+		<plugins>
+			<plugin>
+				<groupId>com.github.eirslett</groupId>
+				<artifactId>frontend-maven-plugin</artifactId>
+				<version>0.0.28</version>
+				<configuration>
+					<workingDirectory>./</workingDirectory>
+					<nodeVersion>${node.version}</nodeVersion>
+					<npmVersion>${npm.version}</npmVersion>
+					<nodeDownloadRoot>http://nodejs.org/dist/</nodeDownloadRoot>
+					<npmDownloadRoot>http://registry.npmjs.org/npm/-/</npmDownloadRoot>
+					<installDirectory>./</installDirectory>
+				</configuration>
+				<executions>
+					<execution>
+						<id>install node and npm</id>
+						<goals>
+							<goal>install-node-and-npm</goal>
+						</goals>
+						<phase>generate-resources</phase>
+					</execution>
+					<execution>
+						<id>npm install</id>
+						<goals>
+							<goal>npm</goal>
+						</goals>
+						<phase>generate-resources</phase>
+						<configuration>
+							<arguments>ci --loglevel=error</arguments>
+						</configuration>
+					</execution>
+					<execution>
+						<id>npm run-script build-prod</id>
+						<phase>prepare-package</phase>
+						<goals>
+							<goal>npm</goal>
+						</goals>
+						<configuration>
+							<arguments>run-script build-dev</arguments>
+						</configuration>
+					</execution>
+				</executions>
+			</plugin>
+		</plugins>
+	</build>
+   ```
+ 
 
