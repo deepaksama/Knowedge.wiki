@@ -54,12 +54,9 @@
 				<artifactId>frontend-maven-plugin</artifactId>
 				<version>1.12.1</version>
 				<configuration>
-					<workingDirectory>./</workingDirectory>
+					<workingDirectory>src/main/java/web/magic-app/</workingDirectory>
 					<nodeVersion>${node.version}</nodeVersion>
 					<npmVersion>${npm.version}</npmVersion>
-					<nodeDownloadRoot>http://nodejs.org/dist/</nodeDownloadRoot>
-					<npmDownloadRoot>http://registry.npmjs.org/npm/-/</npmDownloadRoot>
-					<installDirectory>./</installDirectory>
 				</configuration>
 				<executions>
 					<execution>
@@ -67,31 +64,42 @@
 						<goals>
 							<goal>install-node-and-npm</goal>
 						</goals>
-						<phase>generate-resources</phase>
 					</execution>
 					<execution>
 						<id>npm install</id>
 						<goals>
 							<goal>npm</goal>
 						</goals>
-						<phase>generate-resources</phase>
-						<configuration>
-							<arguments>ci --loglevel=error</arguments>
-						</configuration>
 					</execution>
 					<execution>
-						<id>npm run-script build-prod</id>
-						<phase>prepare-package</phase>
+						<id>npm run build</id>
 						<goals>
 							<goal>npm</goal>
 						</goals>
 						<configuration>
-							<arguments>run-script build-dev</arguments>
+							<arguments>run build</arguments>
 						</configuration>
+					</execution>
+					<execution>
+						<id>prod</id>
+						<goals>
+							<goal>npm</goal>
+						</goals>
+						<configuration>
+							<arguments>run-script build</arguments>
+						</configuration>
+						<phase>generate-resources</phase>
 					</execution>
 				</executions>
 			</plugin>
 		</plugins>
+
+		<resources>
+			<resource>
+				<!-- we copy the content of the magic-app directory in the final artifact -->
+				<directory>src/main/java/web/magic-app/dist/magic-app</directory>
+			</resource>
+		</resources>
 	</build>
    ```
    * Now add the below to root pom _**magic/pom.xml**_ unter _**<properties></properties>**_ to specify node and npm versions
