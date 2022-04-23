@@ -121,7 +121,10 @@
    ```
 ## Create Minimal Backend code
   * Step 1: Add Controller class
-     * Right click on com.example.magic and click on New -> Class and add .web in package and provide class name as HelloWorldClass
+     * Right-click on _com.example.magic_ package and click on _New -> Class_ and add .web in the package and provide class name as HelloWorldController
+
+      ![Controller Class](https://github.com/deepaksama/Knowedge/blob/main/images/new-controller.png)
+
      * Add this code to Controller class
    ``` Java
    import org.springframework.web.bind.annotation.RequestMapping;
