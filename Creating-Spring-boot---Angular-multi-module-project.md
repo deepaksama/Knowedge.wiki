@@ -9,9 +9,9 @@
 
 
    * Now modify the pom.xml to add below
-   ``` xml 
+``` xml 
       <packaging> pom </packaging>
-   ```
+```
 ### Step 2: Add backend module
    * Now right click on the project folder and select _New -> Other_ and click on **Next**
    * Enter module name as **backend** and check the _Create simple project_ checkbox and click on **Next**
@@ -21,7 +21,7 @@
 ### Step 4: Move application to backend module
    * Right click on application files package and select _Refactor -> Move_ and select _src/main/java_ from backend module
 ### Step 5: Move build plugin config from root pom _**magic/pom.xml**_ to _**magic/backend/pom.xml**_
-   ```xml
+```xml
 	<build>
 		<plugins>
 			<plugin>
@@ -30,7 +30,7 @@
 			</plugin>
 		</plugins>
 	</build> 
-   ```
+```
 ### Step 6: Modify backend and frontend module pom files to include jar packaging
    * Modify the pom.xml to add below
    ``` xml 
@@ -46,7 +46,7 @@
       In this command, we are skipping the git repository creation and creating a directory _**web**_ and angular application with the name _**magic-app**_ 
       * Select Add routing as y and stylesheet format as CSS
    * Now add the below build configuration in _**frontend/pom.xml**_
-   ``` xml
+``` xml
 	<build>
 		<plugins>
 			<plugin>
@@ -101,9 +101,70 @@
 			</resource>
 		</resources>
 	</build>
-   ```
+ ```
    * Now add the below to root pom _**magic/pom.xml**_ unter _**<properties></properties>**_ to specify node and npm versions
    ``` xml
 		<node.version>16.14.2</node.version>
 		<npm.version>8.5.0</npm.version>
    ```
+## Create Minimal Backend code
+  * Step 1: Add Controller class
+     * Right click on com.example.magic and click on New -> Class and add .web in package and provide class name as HelloWorldClass
+     * Add this code to Controller class
+   ``` Java
+   import org.springframework.web.bind.annotation.RequestMapping;
+   import org.springframework.web.bind.annotation.RestController;
+
+   @RestController
+   public class HelloWorldController {
+       @RequestMapping("/hello")
+       public String hello() {
+           return "HellowWorld!";
+       }
+   }
+   ```
+## Packaging Backend and FrontEnd into a single executable jar
+   * Modify **spring-boo-maven-plugin** to look as below
+   ``` Xml
+    <plugin>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-maven-plugin</artifactId>
+        <executions>
+            <execution>
+                <goals>
+                    <goal>repackage</goal>
+                </goals>
+            </execution>
+        </executions>
+    </plugin>
+   ```
+   * Now add the below plugin config to **matic/backend/pom.xml**
+``` XML
+    <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-dependency-plugin</artifactId>
+        <version>3.3.0</version>
+        <executions>
+            <execution>
+                <id>merge</id>
+                <phase>initialize</phase>
+                <goals>
+                    <goal>unpack</goal>
+                </goals>
+                <configuration>
+                    <artifactItems>
+                        <artifactItem>
+                            <groupId>${project.groupId}</groupId>
+                            <artifactId>frontend</artifactId>
+                            <type>jar</type>
+                            <overWrite>true</overWrite>
+                            <outputDirectory>${project.build.directory}/classes/static</outputDirectory>
+                        </artifactItem>
+                    </artifactItems>
+                </configuration>
+            </execution>
+        </executions>
+    </plugin>
+```
+
+
