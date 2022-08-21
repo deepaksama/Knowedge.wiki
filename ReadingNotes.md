@@ -29,5 +29,17 @@
       ` docker ps -a`
 
 
+### Kubernetes
+
+* Kubernetes manages resources i.e Virtual Servers
+* Different cloud providers have different names for these virtual servers
+  * AWS calls them EC2
+  * Azure calls them virtual machines
+  * GCP calls them Compute engine
+and Kubernetes call them generically as Nodes
+
+
+
+
 
    
