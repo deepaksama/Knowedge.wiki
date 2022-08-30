@@ -71,3 +71,4 @@ KubeCtl
    - kubectl get sevices/service
    - kubectl get replicasets/replicaset
    - kubectl get pods/pod
+   - Note: -o wide option gives more details
