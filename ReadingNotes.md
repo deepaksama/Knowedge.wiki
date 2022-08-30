@@ -67,3 +67,7 @@ KubeCtl
    - kubectl create deployment --image=deepaksama26/kube-demo:0.0.1-SNAPSHOT
    - kubectl expose deployment --type=LoadBalancer --port=8080
    
+   - kubectl get deployments/deployment
+   - kubectl get sevices/service
+   - kubectl get replicasets/replicaset
+   - kubectl get pods/pod
