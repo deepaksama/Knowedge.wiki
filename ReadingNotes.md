@@ -38,4 +38,25 @@
   * GCP calls them Compute engine
 and Kubernetes call them generically as Nodes
 
+
+
+Configure GKE (Google Kubernetes Engine)
+    gcloud config set account <ACCOUNT> 
+    gcloud config set project <PROJECT_NAME>
+    gcloud config set compute/zone <ZONE> 
+
+    Ex:
+    gcloud config set account cloud_user_p_dae418f5@linuxacademygclabs.com
+    gcloud config set project 
+    gcloud config set compute/zone us-central-a
+
+Login
+    gcloud auth login
+    
+Creatng cluster
+    gcloud container clusters 
+        - create <CLUSTER_NAME> --num-nodes=<NUMBER_OF_NODES_IN_CLUSTER>
+        - get-credentials <CLUSTER_NAME>  
+        - 
+
    
