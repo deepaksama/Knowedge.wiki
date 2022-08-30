@@ -72,3 +72,8 @@ KubeCtl
    - kubectl get replicasets/replicaset
    - kubectl get pods/pod
    - Note: -o wide option gives more details
+   - kubectl describe <TYPE> <ID> - gives complete details about the type
+   - kubectl describe pod <pod-id>
+   - kubectl scale deployment kube-demo --replicas=3
+
+
