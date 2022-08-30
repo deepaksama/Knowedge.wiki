@@ -52,11 +52,18 @@ Configure GKE (Google Kubernetes Engine)
 
 Login
     gcloud auth login
+
+Install pugin
+   gcloud components install gke-gcloud-auth-plugin
+
     
 Creatng cluster
     gcloud container clusters 
         - create <CLUSTER_NAME> --num-nodes=<NUMBER_OF_NODES_IN_CLUSTER>
         - get-credentials <CLUSTER_NAME>  
         - 
-
+KubeCtl
+------
+   - kubectl create deployment --image=deepaksama26/kube-demo:0.0.1-SNAPSHOT
+   - kubectl expose deployment --type=LoadBalancer --port=8080
    
