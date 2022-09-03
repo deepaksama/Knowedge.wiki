@@ -4,9 +4,9 @@
 ### kubectl
    **_kubectl_** A command line tool for working with Kubernetes clusters.  Installation using package managers:
    * Windows
-   > ``` choco install kubernetes-cli ```
+      > ``` choco install kubernetes-cli ```
    * MacOS
-   > ``` brew install kubectl ```
+      > ``` brew install kubectl ```
 
 ### eksctl
 
