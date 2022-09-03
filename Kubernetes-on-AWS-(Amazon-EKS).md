@@ -5,8 +5,7 @@
    **_kubectl_** A command line tool for working with Kubernetes clusters.
 ### eksctl
 
-   **eksctl** is a simple command line utility for creating and managing Kubernetes clusters on Amazon EKS
-
+   **eksctl** is a simple command line utility for creating and managing Kubernetes clusters on Amazon EKS.  Ref Doc: [Installation](https://eksctl.io/introduction/#installation)
   * Windows
 
      ``` choco install eksctl ```
@@ -15,7 +14,6 @@
       brew tap weaveworks/tap
       brew install weaveworks/tap/eksctl
       ```
-  * Ref Doc: [Installation](https://eksctl.io/introduction/#installation)
 
 > Quick Info:
 > - Kubernetes managing service on GCP is called GKE ( Google Kubernetes Engine)
