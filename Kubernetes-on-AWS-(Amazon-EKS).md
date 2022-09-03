@@ -1,0 +1,24 @@
+#  Kubernetes on AWS(Amazon EKS)
+
+## Installations
+### kubectl
+   **_kubectl_** A command line tool for working with Kubernetes clusters.
+### eksctl
+
+   **eksctl** is a simple command line utility for creating and managing Kubernetes clusters on Amazon EKS
+
+  * Windows
+
+     ``` choco install eksctl ```
+  * MacOS
+      ```
+      brew tap weaveworks/tap
+      brew install weaveworks/tap/eksctl
+      ```
+
+
+> Quick Info:
+> - Kubernetes managing service on GCP is called GKE ( Google Kubernetes Engine)
+> - Kubernetes managing service on AWS is called EKS ( Elastic Kubernetes Service)
+> - Kubernetes managing service on Azure is called AKS ( Azure Kubernetes Service)
+> - There is no free tier for Kubernetes on AWS and Azure
