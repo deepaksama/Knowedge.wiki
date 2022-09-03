@@ -15,7 +15,7 @@
       brew tap weaveworks/tap
       brew install weaveworks/tap/eksctl
       ```
-
+  * Ref Doc: [Installation](https://eksctl.io/introduction/#installation)
 
 > Quick Info:
 > - Kubernetes managing service on GCP is called GKE ( Google Kubernetes Engine)
