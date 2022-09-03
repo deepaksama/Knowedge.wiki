@@ -5,7 +5,7 @@
    **_kubectl_** A command line tool for working with Kubernetes clusters.
 ### eksctl
 
-   **eksctl** is a simple command line utility for creating and managing Kubernetes clusters on Amazon EKS.  Ref Doc: [Installation](https://eksctl.io/introduction/#installation)
+   **eksctl** is a simple command line utility for creating and managing Kubernetes clusters on Amazon EKS.  Official documentation reference: [Installation](https://eksctl.io/introduction/#installation)
   * Windows
 
      ``` choco install eksctl ```
