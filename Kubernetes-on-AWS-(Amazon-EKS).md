@@ -21,11 +21,12 @@
 
 
 ## Documentation reference:
-* kubectl installation :
-
-   1.[Installation](https://docs.aws.amazon.com/eks/latest/userguide/install-kubectl.html)
+### kubectl installation :
+   1. Amazon: [Installation](https://docs.aws.amazon.com/eks/latest/userguide/install-kubectl.html)
    1. Official: [Installation](https://kubernetes.io/docs/tasks/tools/#kubectl)
-* Official eksctl installation : [Installation](https://eksctl.io/introduction/#installation)
+
+### eksctl installation : 
+   1. Official : [Installation](https://eksctl.io/introduction/#installation)
 
 
 > Quick Info:
