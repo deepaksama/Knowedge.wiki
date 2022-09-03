@@ -17,6 +17,7 @@
 
 
 ## Official documentation reference:
+* kubectl installation : [Installation](https://docs.aws.amazon.com/eks/latest/userguide/install-kubectl.html)
 * eksctl installation : [Installation](https://eksctl.io/introduction/#installation)
 
 > Quick Info:
