@@ -59,3 +59,19 @@
 > - Kubernetes managing service on AWS is called EKS ( Elastic Kubernetes Service)
 > - Kubernetes managing service on Azure is called AKS ( Azure Kubernetes Service)
 > - There is no free tier for Kubernetes on AWS and Azure
+
+* Piece of code that need to be added to yml
+```
+storageClassName: mysql-database-ssd
+```
+
+```
+apiVersion:storage.k8s.io/v1
+kind:StorageClass
+metadata:
+   name: mysql-database-ssd
+provisioner: kubernetes.io/aws-ebs
+parameters:
+   type:gp2
+
+```
