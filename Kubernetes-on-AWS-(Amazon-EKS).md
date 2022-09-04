@@ -72,6 +72,7 @@ metadata:
    name: mysql-database-ssd
 provisioner: kubernetes.io/aws-ebs
 parameters:
-   type:gp2
+  type: gp2
+  fsType: ext4 
 
 ```
