@@ -20,21 +20,7 @@
       > ```
 
 ## Objects
-
-<div hidden>
-```
-@startwbs kubernetesObjects
-+ Kubernetes Objects 
-++ Workloads
-+++ Pods 
-+++ Controllers 
-++ Configurations
-++ Connectivity
-++ Storage 
-@endwbs
-```
-</div>
-![](kubernetesObjects.svg)
+![Kubernetes-Objects](https://github.com/deepaksama/Knowedge/blob/main/images/kubernetes-objects.png)
 
 ## Documentation reference:
 ### kubectl installation :
