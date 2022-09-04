@@ -18,7 +18,7 @@
       > brew tap weaveworks/tap
       > brew install weaveworks/tap/eksctl
       > ```
-
+      >
 
 ## Documentation reference:
 ### kubectl installation :
@@ -30,27 +30,28 @@
 
 ## Commands
 ### eksctl 
-   * Creating cluster
-      Syntax:
-         eksctl create  cluster
+#### Creating cluster
+* Syntax: 
+   > ``` eksctl create  cluster ```
 
->          ```
->             OPTIONS : 
->                 --name=<RESOURCE_NAME>
->                 --region=<REGION>
->                 --nodegroup-name=<GROUP_NAME>
->                 --node-type=<NODE_TYPE>
->                 --nodes=<NUMBER_OF_NODES>
->                 --min-nodes=<NUMBER_OF_NODES>
->                 --max-nodes=<NUMBER_OF_NODES>
->             FLAGS:   
->                   --managed
->                   --asg-access 
->          ```
+    > ```
+    > OPTIONS : 
+    >    --name=<RESOURCE_NAME>
+    >    --region=<REGION>
+    >    --nodegroup-name=<GROUP_NAME>
+    >    --node-type=<NODE_TYPE>
+    >    --nodes=<NUMBER_OF_NODES>
+    >    --min-nodes=<NUMBER_OF_NODES>
+    >    --max-nodes=<NUMBER_OF_NODES>
+    > FLAGS:   
+    >    --managed
+    >    --asg-access 
+    > ```
+ 
 * Example
-> ```
-> eksctl create cluster --name=kube-demo-cluster --region=us-east-1a --node-group=kube-demo-nodegroup --node-type=t2-medium --nodes=3 --min-node=3 --max-nodes=7 --managed --asg-access
-> ``` 
+   > ```
+   > eksctl create cluster --name=kube-demo-cluster --region=us-east-1a --node-group=kube-demo-nodegroup --node-type=t2-medium --nodes=3 --min-node=3 --max-nodes=7 --managed --asg-access
+   > ``` 
 
 
 > Quick Info:
