@@ -18,7 +18,23 @@
       > brew tap weaveworks/tap
       > brew install weaveworks/tap/eksctl
       > ```
-      >
+
+## Objects
+
+<div hidden>
+```
+@startwbs kubernetesObjects
++ Kubernetes Objects 
+++ Workloads
++++ Pods 
++++ Controllers 
+++ Configurations
+++ Connectivity
+++ Storage 
+@endwbs
+```
+</div>
+![](kubernetesObjects.svg)
 
 ## Documentation reference:
 ### kubectl installation :
@@ -52,6 +68,8 @@
    > ```
    > eksctl create cluster --name=kube-demo-cluster --region=us-east-1a --node-group=kube-demo-nodegroup --node-type=t2-medium --nodes=3 --min-node=3 --max-nodes=7 --managed --asg-access
    > ``` 
+
+
 
 
 > Quick Info:
