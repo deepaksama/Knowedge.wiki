@@ -52,10 +52,6 @@ Configure GKE (Google Kubernetes Engine)
 
 Login
     gcloud auth login
-
-Install pugin
-   gcloud components install gke-gcloud-auth-plugin
-
     
 Creatng cluster
     gcloud container clusters 
@@ -75,5 +71,10 @@ KubeCtl
    - kubectl describe <TYPE> <ID> - gives complete details about the type
    - kubectl describe pod <pod-id>
    - kubectl scale deployment kube-demo --replicas=3
+
+
+
+Mysql installation with docker
+------------------------------
 
 
