@@ -1,14 +1,21 @@
 # Git
 
-1. [Introduction](#introduction)
-   1. [What is Version Control?](#what-is-version-control)
-   1. [What is Git?](#what-is-git)
-1. [Setup](#setup)
-   1. [Installation](#installation)
-   1. [Verification](#verification)
-   1. [Configuring](#configuring)
-1. [Terminology](#terminology)
-2. [Architecture](#architecture)
+- [Git](#git)
+  - [Introduction](#introduction)
+    - [What is Version Control?](#what-is-version-control)
+    - [What is Git?](#what-is-git)
+  - [Setup](#setup)
+    - [Installation](#installation)
+    - [Verification](#verification)
+    - [Configuring](#configuring)
+  - [Terminology](#terminology)
+  - [Architecture](#architecture)
+  - [Commands Reference](#commands-reference)
+    - [Working on the local repository](#working-on-the-local-repository)
+      - [Basic commands](#basic-commands)
+      - [Diff commands](#diff-commands)
+      - [Branch commands](#branch-commands)
+    - [Working with the remote repository](#working-with-the-remote-repository)
 
 ## Introduction
 
@@ -58,7 +65,7 @@ Run the below commands to configure the identity:
 * Commit : 
 * Head
 ## Architecture
-![Architecture](https://github.com/swapnanimmala/knowledge/blob/main/git_architecture.png)
+![Architecture](https://github.com/deepaksama/Knowedge/blob/main/git/images/git_architecture.png?raw=true)
 ## Commands Reference
 ### Working on the local repository
 #### Basic commands
