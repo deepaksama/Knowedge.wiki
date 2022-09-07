@@ -5,11 +5,11 @@
 ### Step 1: Create a spring boot project with minimum dependencies using spring initializer [https://start.spring.io/](https://start.spring.io/)
    * Initializer config
 
-      ![Spring Boot Initializer](https://github.com/deepaksama/Knowedge/blob/main/images/spring-initializer.png)
+      ![Spring Boot Initializer](https://github.com/deepaksama/Knowedge/blob/main/spring/springboot-angular-multimodule-proj/images/spring-initializer.png)
 
    * Project should look like the below:
 
-      ![Project View 1](https://github.com/deepaksama/Knowedge/blob/main/images/project-view-1.png)
+      ![Project View 1](https://github.com/deepaksama/Knowedge/blob/main/spring/springboot-angular-multimodule-proj/images/project-view-1.png)
 
    * Now modify the pom.xml to add below
 ``` xml 
@@ -18,15 +18,15 @@
 ### Step 2: Add backend module
    * Now right-click on the project folder and select _New -> Other_.  Select _Maven Module_ in the dialog box and click on **Next**
 
-      ![Add New Module](https://github.com/deepaksama/Knowedge/blob/main/images/new-module.png)
+      ![Add New Module](https://github.com/deepaksama/Knowedge/blob/main/spring/springboot-angular-multimodule-proj/images/new-module.png)
 
    * Enter module name as **backend** and check the _Create simple project_ checkbox and click on **Next**
 
-      ![New Module 2](https://github.com/deepaksama/Knowedge/blob/main/images/new-module-2.png)
+      ![New Module 2](https://github.com/deepaksama/Knowedge/blob/main/spring/springboot-angular-multimodule-proj/images/new-module-2.png)
 
    * Enter GroupId, Name, and Description appropriately
 
-      ![New Module 3](https://github.com/deepaksama/Knowedge/blob/main/images/new-module-3.png)
+      ![New Module 3](https://github.com/deepaksama/Knowedge/blob/main/spring/springboot-angular-multimodule-proj/images/new-module-3.png)
 
 ### Step 3: Follow Step 2 and create new module **frontend**
 ### Step 4: Move application to backend module
@@ -56,7 +56,7 @@
    * Under web directory Run **ng new -skip-git magic-app
       In this command, we are skipping the git repository creation and creating a directory _**web**_ and angular application with the name _**magic-app**_ 
       * Select Add routing as y and stylesheet format as CSS
-         ![Angular App Creation](https://github.com/deepaksama/Knowedge/blob/main/images/angular-app-creation.png)
+         ![Angular App Creation](https://github.com/deepaksama/Knowedge/blob/main/spring/springboot-angular-multimodule-proj/images/angular-app-creation.png)
    * Now add the below build configuration in _**frontend/pom.xml**_
 ``` xml
 	<build>
@@ -123,7 +123,7 @@
   * Step 1: Add Controller class
      * Right-click on _com.example.magic_ package and click on _New -> Class_ and add .web in the package and provide class name as HelloWorldController
 
-      ![Controller Class](https://github.com/deepaksama/Knowedge/blob/main/images/new-controller.png)
+      ![Controller Class](https://github.com/deepaksama/Knowedge/blob/main/spring/springboot-angular-multimodule-proj/images/new-controller.png)
 
      * Add this code to Controller class
    ``` Java
