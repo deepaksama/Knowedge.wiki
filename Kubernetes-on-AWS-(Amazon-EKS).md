@@ -18,10 +18,7 @@
       > brew tap weaveworks/tap
       > brew install weaveworks/tap/eksctl
       > ```
-
-## Objects
-![Kubernetes-Objects](https://github.com/deepaksama/Knowedge/blob/main/images/kubernetes-objects.png)
-
+ z`
 ## Documentation reference:
 ### kubectl installation :
    1. Amazon: [Installation](https://docs.aws.amazon.com/eks/latest/userguide/install-kubectl.html)
